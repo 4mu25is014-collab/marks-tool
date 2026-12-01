@@ -3,3 +3,6 @@ usn:4mu25is014
 branch:ise
 ph:123456789
 college:MRIT
+email:4mu25is014@mysururoyal.org
+Rollno:014O
+
